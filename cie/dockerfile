@@ -1,0 +1,7 @@
+FROM python:3.14
+
+WORKDIR /example
+
+COPY bank.py .
+
+CMD ["python", "bank.py"]

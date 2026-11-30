@@ -1,0 +1,7 @@
+FROM python:3.14
+
+WORKDIR /marks
+
+COPY student.py .
+
+CMD ["python", "student.py"]
